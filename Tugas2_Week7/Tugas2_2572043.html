@@ -1,0 +1,351 @@
+<!-- 2572043 - Armando -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaCore - 2572043</title>
+    <link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-dark bg-dark fixed-top navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">NexaCore</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                        <a class="nav-link" href="#layanan">Layanan</a>
+                    </li>
+                     </li>
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                     </li>
+                        <a class="nav-link bg-light text-dark rounded" href="#" onClick="showToast()" .>Hubungi Kami</a>
+                    </li>
+                </ul>
+            </nav>
+    </header>
+    <main>
+        <section>
+            <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="5000">
+                        <img src="pict1.jpg" class="d-block w-100 object-fit-cover" height="500" alt="pict1">
+                        <div class="card-img-overlay bg-opacity-50 bg-dark"></div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Membangun Masa Depan Digital</h5>
+                            <p>Solusi teknologi terpercaya untuk bisnis Anda.</p>
+                            <button class="bg-light text-dark rounded p-2">
+                                Lihat Layanan
+                            </button>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-interval="5000">
+                        <img src="pict2.jpg" class="d-block w-100 object-fit-cover" height="500" alt="pict2">
+                        <div class="card-img-overlay bg-opacity-50 bg-dark"></div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Talenta Profesional Berpengalaman</h5>
+                            <p>Lebih dari 200 talenta siap mendampingi Anda.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" data-bs-interval="5000">
+                        <img src="pict3.jpg" class="d-block w-100 object-fit-cover" height="500" alt="pict3">
+                        <div class="card-img-overlay bg-opacity-50 bg-dark"></div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Teknologi untuk Pertumbuhan</h5>
+                            <p>Dari AI hingga cloud -- semua dalam satu atap.</p>
+                            <button class="bg-light text-dark rounded p-2">
+                                Konsultasi Gratis
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+        <section class="bg-dark text-white">
+            <div class="container p-5">
+                <div class="row">
+                    <div class="col-md-4 col-lg-3">
+                        <h2>15+</h2>
+                        <p>TAHUN PENGALAMAN</p>
+                    </div>
+                    <div class="col-md-4 col-lg-3">
+                        <h2>500+</h2>
+                        <p>PROYEK SELESAI</p>
+                    </div>
+                    <div class="col-md-4 col-lg-3">
+                        <h2>120+</h2>
+                        <p>KLIEN AKTIF</p>
+                    </div>
+                    <div class="col-md-4 col-lg-3">
+                        <h2>1328</h2>
+                        <p>-</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container my-5">
+            <h3 id="layanan">Layanan Kami</h3>
+            <p>Rangkaian layanan teknologi untuk mendorong pertumbuhan bisnis Anda.</p>
+            <div class="row row-gap-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-code-slash fs-2 mb-3 d-block"></i>
+                            <h5 class="card-title">Software Development</h5>
+                            <p class="card-text text-muted small">Pengembangan aplikasi web & mobile dari hulu ke hilir
+                                sesuai kebutuhan bisnis Anda.</p>
+                            <span class="badge bg-secondary" tabindex="0" data-bs-toggle="popover"
+                                data-bs-trigger="hover focus" data-bs-title="Teknologi"
+                                data-bs-content="React, Vue, Flutter, Node.js, Laravel, Python">
+                                Info Teknologi
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-cloud-arrow-up fs-2 mb-3 d-block"></i>
+                            <h5 class="card-title">Cloud Infrastructure</h5>
+                            <p class="card-text text-muted small">Arsitektur cloud yang scalable dan aman untuk operasional bisnis anda.</p>
+                            <span class="badge bg-secondary" tabindex="0" data-bs-toggle="popover"
+                                data-bs-trigger="hover focus" data-bs-title="Platform"
+                                data-bs-content="AWS, Google Cloud, Microsoft Azure, dan layanan hybrid cloud.">
+                                Info Platform
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-cpu fs-2 mb-3 d-block"></i>
+                            <h5 class="card-title">AI & Data Analytics</h5>
+                            <p class="card-text text-muted small">Ubah data mentah menjadi insight bisnis yang actionable dengan solusi AI kami.</p>
+                            <span class="badge bg-secondary" tabindex="0" data-bs-toggle="popover"
+                                data-bs-trigger="hover focus" data-bs-title="Solusi AI"
+                                data-bs-content="Machine learning, NLP, computer vision, dan business intelligence dashboard.">
+                                Info Solusi
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-shield-check fs-2 mb-3 d-block"></i>
+                            <h5 class="card-title">Cybersecurity</h5>
+                            <p class="card-text text-muted small">Perlindungan aset digital dengan sistem keamanan berlapis standar internasional.</p>
+                            <span class="badge bg-secondary" tabindex="0" data-bs-toggle="popover"
+                                data-bs-trigger="hover focus" data-bs-title="Layanan Keamanan"
+                                data-bs-content="Penetration testing, audit keamanan, SOC monitoring, dan ISO 27001 compliance.">
+                                Info Layanan
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-pallete fs-2 mb-3 d-block"></i>
+                            <h5 class="card-title">UI/UX Design</h5>
+                            <p class="card-text text-muted small">Desain antarmuka yang intuitif dan estetik untuk meningkatkan konversi pengguna.</p>
+                            <span class="badge bg-secondary" tabindex="0" data-bs-toggle="popover"
+                                data-bs-trigger="hover focus" data-bs-title="Proses Design"
+                                data-bs-content="Research, wireframing, prototyping, usability testing, dan design system.">
+                                Info Proses
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <i class="bi bi-graph-up-arrow fs-2 mb-3 d-block"></i>
+                            <h5 class="card-title">IT Consulting</h5>
+                            <p class="card-text text-muted small">Konsultasi strategis untuk merancang roadmap teknologi selaras target bisnis.</p>
+                            <span class="badge bg-secondary" tabindex="0" data-bs-toggle="popover"
+                                data-bs-trigger="hover focus" data-bs-title="Cakupan Konsultasi"
+                                data-bs-content="Digital transformation, IT strategy, vendor assessment, dan change management.">
+                                Info Cakupan
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="container my-5">
+            <h3 id="faq">Pertanyaan Umum</h3>
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Berapa lama waktu pengerjaan proyek rata-rata?
+                    </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Bergantung skala proyek. Proyek kecil dapat selesai dalam 2–4 minggu, sedangkan proyek enterprise biasanya membutuhkan 3–9 bulan. Kami selalu memberikan timeline yang transparan di awal engagement.
+
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Apakah tersedia layanan maintenance pasca-launch?
+                    </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Ya. Kami menyediakan paket maintenance dan support komprehensif mulai dari bug fixing, pembaruan keamanan, hingga penambahan fitur. Tim siap 24/7 untuk klien paket Enterprise.
+                    </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Teknologi apa saja yang digunakan?
+                    </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Kami menguasai React, Vue, Next.js (frontend), Node.js, Python, Laravel (backend), AWS/GCP/Azure (cloud), serta TensorFlow dan PyTorch untuk kebutuhan AI/ML
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        Bagaimana model kerja sama dan pembayarannya?
+                    </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        Tersedia tiga model: Fixed Price untuk scope yang jelas, Time & Material untuk proyek yang dinamis, dan Dedicated Team untuk kebutuhan jangka panjang. Pembayaran dilakukan bertahap sesuilih milestone.
+                    </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                        Apakah melayani klien dari luar Indonesia?
+                    </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                       Ya. Kami memiliki klien aktif di Singapura, Malaysia, Australia, dan Eropa. Tim kami terbiasa bekerja lintas zona waktu dengan Bahasa Inggris sebagai bahasa komunikasi profesional.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-secondary py-4">
+        <div class="container">
+            <div class="row py-4">
+                <div class="col-md-3 col-lg-4">
+                    <h2 class="text-light">NexaCore</h2>
+                    <p class="muted">Teknologi untuk pertumbuhan Partner digital terpercaya sejak 2009.</p>
+                </div>
+                <div class="col-md-3 col-lg-2">
+                    <h3 class="text-light">LAYANAN</h3>
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Software Dev</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Cloud</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">AI & Data</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Cybersecurity</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-lg-2">
+                    <h3 class="text-light">LAYANAN</h3>
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Karir</a>
+                        </li>
+                         <li class="nav-item">
+                            <a class="nav-link" href="#">Blog</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h3 class="text-light">IKUTI KAMI</h3>
+                    <div class="d-flex gap-2">
+                        <a href="https://linkedin.com" class="text-secondary">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="https://x.com" class="text-secondary">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com" class="text-secondary">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://github.com" class="text-secondary">
+                            <i class="bi bi-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center mb-0">2572043 - Armando</p>
+    </footer>
+    <div class="toast position-fixed bottom-0 end-0" role="alert" aria-live="assertive" aria-atomic="true" id="contactToast">
+        <div class="toast-header">
+            
+            <strong class="me-auto">
+                <i class="bi bi-envelope-check text-success"></i>
+                  Pesan Terkirim! </strong>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body">
+            Terima kasih! Tim kami akan menghubungi Anda dalam 
+            <span class="fw-bold">
+                1×24 jam.
+            </span>
+        </div>
+    </div>
+</body>
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+></script>
+<script>
+ document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => {
+ new bootstrap.Popover(el);
+ });
+ function showToast() {
+
+bootstrap.Toast.getOrCreateInstance(document.getElementById('contactToast')).show(
+);
+ }
+</script>
+</html>
